@@ -74,8 +74,8 @@
     .sign-row {
       display: flex;
       justify-content: space-between;
-      align-items: flex-end;
-      margin-top: 10mm;
+      align-items: flex-start;
+      margin-top: 14mm;
     }
     .signatory {
       font-size: 11pt;
@@ -83,21 +83,25 @@
     }
     .signatory .name { font-weight: 700; }
     .qr-verify {
+      position: absolute;
+      right: 12.7mm;
+      top: 236mm;
+      z-index: 2;
       display: flex;
       flex-direction: column;
       align-items: center;
       text-align: center;
     }
     .qr-box {
-      width: 24mm;
-      height: 24mm;
+      width: 22mm;
+      height: 22mm;
       display: flex;
       align-items: center;
       justify-content: center;
     }
     .qr-caption {
-      margin-top: 1.5mm;
-      font-size: 7.5pt;
+      margin-top: 1.2mm;
+      font-size: 7pt;
       font-weight: 600;
       color: #27272a;
     }
@@ -159,11 +163,12 @@
           <div class="name">Razal Majeed</div>
           <div>CEO</div>
         </div>
-        <div class="qr-verify">
-          <div class="qr-box">{{qr}}</div>
-          <div class="qr-caption">Scan to verify</div>
-        </div>
       </div>
+    </div>
+
+    <div class="qr-verify">
+      <div class="qr-box">{{qr}}</div>
+      <div class="qr-caption">Scan to verify</div>
     </div>
 
     <div class="partners">
