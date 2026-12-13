@@ -91,10 +91,6 @@
     .qr-box {
       width: 24mm;
       height: 24mm;
-      padding: 1.5mm;
-      border: 0.35mm solid #d4d4d8;
-      border-radius: 1.5mm;
-      background: #fff;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -104,11 +100,6 @@
       font-size: 7.5pt;
       font-weight: 600;
       color: #27272a;
-    }
-    .qr-hash {
-      font-size: 6.5pt;
-      color: #71717a;
-      font-family: monospace;
     }
     .seal {
       width: 39mm;
@@ -171,7 +162,6 @@
         <div class="qr-verify">
           <div class="qr-box">{{qr}}</div>
           <div class="qr-caption">Scan to verify</div>
-          <div class="qr-hash">{{certId}} · {{shortHash}}</div>
         </div>
       </div>
     </div>
