@@ -3,8 +3,13 @@
   "name": "Classic Gold",
   "description": "Formal landscape certificate with QR verification",
   "fields": [
-    "course",
-    "grade"
+    "institution",
+    "durationDays",
+    "startDate",
+    "endDate",
+    "role",
+    "signatoryName",
+    "signatoryTitle"
   ],
-  "updatedAt": "2026-12-13T16:00:00.000Z"
+  "updatedAt": "2026-12-13T17:17:06.405Z"
 }
