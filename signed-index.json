@@ -1,0 +1,33 @@
+{
+  "generatedAt": "2026-12-13T16:32:05.133Z",
+  "programs": [
+    {
+      "id": "program1",
+      "name": "Program 1",
+      "description": "Tentacles sample credential program",
+      "defaultTemplateId": "classic-gold",
+      "createdAt": "2026-12-13T16:00:00.000Z",
+      "updatedAt": "2026-12-13T16:00:00.000Z"
+    }
+  ],
+  "certificates": [
+    {
+      "id": "cert1",
+      "programId": "program1",
+      "programName": "Program 1",
+      "templateId": "classic-gold",
+      "recipientName": "Jane Doe",
+      "title": "Certificate of Achievement",
+      "issuedAt": "2026-12-13T00:00:00.000Z",
+      "fields": {
+        "course": "Full-Stack Engineering",
+        "grade": "Distinction"
+      },
+      "status": "signed",
+      "signedBy": "tentaclespvtltd",
+      "signedAt": "2026-12-13T16:00:00.000Z",
+      "hash": "sha256:d657cb27e4d22bf77f24860786d4e400eda2855847e2a2aa82ea3d58dda62abd",
+      "filePath": "programs/program1/cert1.txt"
+    }
+  ]
+}

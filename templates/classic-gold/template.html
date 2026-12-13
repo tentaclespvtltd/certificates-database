@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    @page { size: A4 landscape; margin: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Georgia', 'Times New Roman', serif;
+      background: #ffffff;
+      color: #0f172a;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 24px;
+    }
+    .certificate {
+      width: 100%;
+      max-width: 980px;
+      aspect-ratio: 1.414 / 1;
+      border: 12px solid #0f172a;
+      outline: 2px solid #d4af37;
+      outline-offset: -20px;
+      padding: 48px 56px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: radial-gradient(circle at top right, #fefce8 0%, #ffffff 45%);
+      position: relative;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 18px;
+    }
+    .brand {
+      font-family: system-ui, sans-serif;
+      font-size: 13px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: #b45309;
+      font-weight: 700;
+    }
+    .program {
+      font-family: system-ui, sans-serif;
+      font-size: 13px;
+      color: #475569;
+      font-weight: 600;
+    }
+    .center {
+      text-align: center;
+      padding: 20px 0;
+    }
+    .title {
+      font-size: 40px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: #0f172a;
+      margin-bottom: 18px;
+    }
+    .subtitle {
+      font-family: system-ui, sans-serif;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      color: #64748b;
+      margin-bottom: 14px;
+    }
+    .recipient {
+      font-size: 46px;
+      font-style: italic;
+      color: #1e293b;
+      border-bottom: 2px solid #d4af37;
+      display: inline-block;
+      padding: 4px 32px 10px;
+      margin-bottom: 18px;
+    }
+    .details {
+      font-family: system-ui, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      color: #334155;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      border-top: 1px solid #e2e8f0;
+      padding-top: 20px;
+      font-family: system-ui, sans-serif;
+    }
+    .meta-block {
+      font-size: 12px;
+      color: #475569;
+      line-height: 1.6;
+    }
+    .meta-block strong { color: #0f172a; }
+    .qr-box {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-align: right;
+    }
+    .qr-frame {
+      width: 96px;
+      height: 96px;
+      padding: 4px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="certificate">
+    <div class="header">
+      <div class="brand">Tentacles Official Credential</div>
+      <div class="program">{{programName}}</div>
+    </div>
+
+    <div class="center">
+      <div class="title">{{title}}</div>
+      <div class="subtitle">This certificate is proudly presented to</div>
+      <div class="recipient">{{recipientName}}</div>
+      <p class="details">
+        For successfully completing <strong>{{course}}</strong> with standing <strong>{{grade}}</strong>.
+      </p>
+    </div>
+
+    <div class="footer">
+      <div class="meta-block">
+        <div><strong>Certificate ID:</strong> {{certId}}</div>
+        <div><strong>Issued Date:</strong> {{issuedDate}}</div>
+        <div><strong>Signed By:</strong> @{{signedBy}} ({{signedDate}})</div>
+        <div><strong>Verification Hash:</strong> {{shortHash}}</div>
+      </div>
+      <div class="qr-box">
+        <div class="meta-block">
+          <div><strong>Scan to verify</strong></div>
+          <div>{{certId}}</div>
+        </div>
+        <div class="qr-frame">{{qr}}</div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

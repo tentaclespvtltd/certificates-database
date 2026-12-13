@@ -1,0 +1,31 @@
+name: Rebuild Signed Certificate Index
+
+on:
+  push:
+    branches: ["main"]
+    paths-ignore:
+      - "signed-index.json"
+      - "README.md"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node scripts/build-index.mjs
+      - name: Commit updated index if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add signed-index.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(index): update signed-index.json [skip ci]"
+            git push
+          fi
