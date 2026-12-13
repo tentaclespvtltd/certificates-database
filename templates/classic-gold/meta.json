@@ -1,7 +1,7 @@
 {
   "id": "classic-gold",
-  "name": "Classic Gold",
-  "description": "Formal landscape certificate with QR verification",
+  "name": "GigToGrow 1.0",
+  "description": "",
   "fields": [
     "institution",
     "durationDays",
@@ -11,5 +11,5 @@
     "signatoryName",
     "signatoryTitle"
   ],
-  "updatedAt": "2026-12-13T17:18:48.272Z"
+  "updatedAt": "2026-12-13T17:19:31.468Z"
 }
