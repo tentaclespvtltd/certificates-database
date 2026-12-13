@@ -3,13 +3,7 @@
   "name": "GigToGrow 1.0",
   "description": "",
   "fields": [
-    "institution",
-    "durationDays",
-    "startDate",
-    "endDate",
-    "role",
-    "signatoryName",
-    "signatoryTitle"
+    "role"
   ],
-  "updatedAt": "2026-12-13T17:19:31.468Z"
+  "updatedAt": "2026-12-13T17:24:36.219394Z"
 }
