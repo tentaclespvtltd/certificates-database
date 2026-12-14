@@ -1,0 +1,16 @@
+{
+  "id": "58c8b527-2026-42e0-82dd-cbd425e3386c",
+  "programId": "gigtogrow",
+  "programName": "GigtoGrow",
+  "templateId": "classic-gold",
+  "recipientName": "ROBERT REJI",
+  "title": "CERTIFICATE OF INTERNSHIP",
+  "issuedAt": "2026-12-14T00:00:00.000Z",
+  "fields": {
+    "role": "Backend Intern"
+  },
+  "status": "signed",
+  "signedBy": "tentaclespvtltd",
+  "signedAt": "2026-12-14T07:24:23.800Z",
+  "hash": "sha256:8dbfac3b747b38ec3cac3d15544040ce2a7e381adad21a81827dda4756b6e266"
+}

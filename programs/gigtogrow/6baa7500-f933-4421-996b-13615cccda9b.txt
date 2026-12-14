@@ -1,0 +1,16 @@
+{
+  "id": "6baa7500-f933-4421-996b-13615cccda9b",
+  "programId": "gigtogrow",
+  "programName": "GigtoGrow",
+  "templateId": "classic-gold",
+  "recipientName": "VAISHAGH AP",
+  "title": "CERTIFICATE OF INTERNSHIP",
+  "issuedAt": "2026-12-14T00:00:00.000Z",
+  "fields": {
+    "role": "Documentation Intern"
+  },
+  "status": "signed",
+  "signedBy": "tentaclespvtltd",
+  "signedAt": "2026-12-14T07:24:23.800Z",
+  "hash": "sha256:c10ec11399bfd4b2a14719ee50a88ec60e5ffd803d45ca17a2aa0303b9df9519"
+}

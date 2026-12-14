@@ -1,0 +1,16 @@
+{
+  "id": "3778cf85-df20-46dc-9e31-2a17874ee5b0",
+  "programId": "gigtogrow",
+  "programName": "GigtoGrow",
+  "templateId": "classic-gold",
+  "recipientName": "MUHAMMED SUHAIB",
+  "title": "CERTIFICATE OF INTERNSHIP",
+  "issuedAt": "2026-12-14T00:00:00.000Z",
+  "fields": {
+    "role": "Frontend Intern"
+  },
+  "status": "signed",
+  "signedBy": "tentaclespvtltd",
+  "signedAt": "2026-12-14T07:24:23.800Z",
+  "hash": "sha256:6b8ee6a4669782c36f200090e371c6d0f4c8b164505ea7c554d4f8057a934bb7"
+}

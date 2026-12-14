@@ -1,0 +1,16 @@
+{
+  "id": "b06636c3-c167-4002-a40e-6ebb6ba09f2b",
+  "programId": "gigtogrow",
+  "programName": "GigtoGrow",
+  "templateId": "classic-gold",
+  "recipientName": "ZEON THERES JAMES",
+  "title": "CERTIFICATE OF INTERNSHIP",
+  "issuedAt": "2026-12-14T00:00:00.000Z",
+  "fields": {
+    "role": "Documentation Intern"
+  },
+  "status": "signed",
+  "signedBy": "tentaclespvtltd",
+  "signedAt": "2026-12-14T07:24:23.800Z",
+  "hash": "sha256:c0643cb90988ddddc079cf236006d0d000531a1ab8c05c6e26444267b4f50385"
+}

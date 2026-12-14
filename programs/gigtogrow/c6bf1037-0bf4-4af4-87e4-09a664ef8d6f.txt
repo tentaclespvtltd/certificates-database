@@ -1,0 +1,16 @@
+{
+  "id": "c6bf1037-0bf4-4af4-87e4-09a664ef8d6f",
+  "programId": "gigtogrow",
+  "programName": "GigtoGrow",
+  "templateId": "classic-gold",
+  "recipientName": "ADHIL MUHAMMED K",
+  "title": "CERTIFICATE OF INTERNSHIP",
+  "issuedAt": "2026-12-14T00:00:00.000Z",
+  "fields": {
+    "role": "Backend Intern"
+  },
+  "status": "signed",
+  "signedBy": "tentaclespvtltd",
+  "signedAt": "2026-12-14T07:24:23.800Z",
+  "hash": "sha256:93376460ef4acf6f0dfa7a5927460ff6240483250a56575bd8b96634436d74fd"
+}

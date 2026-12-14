@@ -1,0 +1,16 @@
+{
+  "id": "d28261a5-fea0-4c83-ba16-3b38fab43e41",
+  "programId": "gigtogrow",
+  "programName": "GigtoGrow",
+  "templateId": "classic-gold",
+  "recipientName": "AMARNATH JAYACHANDRAN",
+  "title": "CERTIFICATE OF INTERNSHIP",
+  "issuedAt": "2026-12-14T00:00:00.000Z",
+  "fields": {
+    "role": "Frontend Intern"
+  },
+  "status": "signed",
+  "signedBy": "tentaclespvtltd",
+  "signedAt": "2026-12-14T07:24:23.800Z",
+  "hash": "sha256:d3d96f9120a75c13473ffe2136dcd69089dd134b7d3ce9e3002ea5997069cb66"
+}

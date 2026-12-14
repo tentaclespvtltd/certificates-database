@@ -1,0 +1,16 @@
+{
+  "id": "581728dd-2772-4b07-a8e5-99c8b6b182e7",
+  "programId": "gigtogrow",
+  "programName": "GigtoGrow",
+  "templateId": "classic-gold",
+  "recipientName": "AMAN K",
+  "title": "CERTIFICATE OF INTERNSHIP",
+  "issuedAt": "2026-12-14T00:00:00.000Z",
+  "fields": {
+    "role": "Testing (QA) Intern"
+  },
+  "status": "signed",
+  "signedBy": "tentaclespvtltd",
+  "signedAt": "2026-12-14T07:24:23.800Z",
+  "hash": "sha256:367c0e9d55e2547c2b9d25c8f4d3ebcc93366792672e28a4ff2f44cd60846f0b"
+}
